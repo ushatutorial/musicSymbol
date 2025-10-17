@@ -1,0 +1,109 @@
+.container{
+  width: 500px;
+  height:500px;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 100px;
+
+}
+.music1{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: yellow;
+}
+.music2{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+   background-color: pink;
+  
+}
+.music3{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+   background-color: red;
+    
+}
+.music4{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: orange;
+  
+  
+}
+.music5{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: bisque;
+  
+}
+.music6{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: yellowgreen;
+  
+}
+.music7{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: lawngreen;
+  
+}
+.music8{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: azure;
+  
+}
+.music9{
+  width: 5px;
+  height:100px;
+  border: 2px solid black;
+  border-radius: 10px / 40px;
+  background-color: burlywood;
+  
+}
+.box{
+ 
+  animation: bounce 1s infinite ease-in-out;
+  
+
+}
+  
+@keyframes bounce {
+  0%   { height: 100px; }/*This is the starting point of the animation*/
+  25%  { height: 150px; }/*So it starts rising slowly from 100px → 150px.*/
+  50%  { height: 200px; }/*top of the bounce*/
+  75%  { height: 130px; }/*Now the bar comes down, but not all the way — only to 130px.*/
+  100% { height: 100px; }/*Finally, the bar returns to its original height (100px).*/
+}
+
+
+/* Delay for each bar to make it staggered */
+.music1 { animation-delay: 0.5s; }
+.music2 { animation-delay: 1.1s; }
+.music3 { animation-delay: 0.5s; }
+.music4 { animation-delay: 0.3s; }
+.music5 { animation-delay: 0.9s; }
+.music6 { animation-delay: 0.5s; }
+.music7 { animation-delay: 0.2s; }
+.music8 { animation-delay: 0.5s; }
+.music9 { animation-delay: 0.8s; }
